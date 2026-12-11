@@ -1,136 +1,148 @@
 <div align="center">
 
-<h1>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1000&color=00D4FF&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Basim+%F0%9F%91%8B;Cloud+%26+DevOps+Engineer;AWS+%7C+Azure+%7C+K8s+%7C+IaC" alt="Typing SVG" />
-</h1>
+<a href="https://github.com/b4xim">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Basim+Ahamed+%F0%9F%91%8B;Cloud+%26+DevSecOps+Engineer;Automating+Infrastructure.+Securing+Delivery." alt="Typing SVG" />
+</a>
 
 <p>
-  <img src="https://img.shields.io/badge/📍Kerala-India-0d1117?style=flat-square&labelColor=161b22&color=21262d" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Status-Open_to_Work-00d4ff?style=flat-square&labelColor=161b22" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Focus-DevOps_·_DevSecOps-58a6ff?style=flat-square&labelColor=161b22" />
+  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Azure-7C3AED?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud" />
+  <img src="https://img.shields.io/badge/Focus-DevOps%20%26%20DevSecOps-2563EB?style=for-the-badge&logo= shield&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/Location-Kerala%2C%20India-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
+
+<a href="https://linkedin.com/in/basim-ahamed"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:ibasimahmed@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-```yaml
-role      : Cloud & DevOps Engineer
-location  : Kerala, India 🇮🇳
-focus     : DevOps · DevSecOps · Cloud Infrastructure
-learning  : Kubernetes · GitOps · DevSecOps
-open_to   : Full-time DevOps / DevSecOps roles — India & UAE
-```
+## ✨ About Me
+
+I'm a **Cloud & DevSecOps Engineer** focused on building reliable cloud infrastructure, automating delivery workflows, and bringing security into the development lifecycle.
+
+- ☁️ Working across **AWS, Azure, and cloud-native infrastructure**.
+- ⚙️ Building automation with **Terraform, Docker, Kubernetes, and CI/CD**.
+- 🔐 Exploring **DevSecOps**, infrastructure security, and secure delivery pipelines.
+- 📈 Implementing observability with **Prometheus, Grafana, and Loki**.
+- 🌍 Open to Cloud, DevOps, and DevSecOps opportunities in **India and the UAE**.
 
 ---
 
-### `>` About
-
-- 🏗️ &nbsp;Building and automating cloud infrastructure on **AWS** and **Azure**
-- 🐳 &nbsp;Hands-on with **Docker, Kubernetes, Terraform, Ansible** and **CI/CD** pipelines
-- 📊 &nbsp;Observability stacks using **Prometheus, Grafana** and **Loki**
-
----
-
-### `>` Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-#### ☁️ Cloud & IaC
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible&theme=dark" />
-</p>
+**Cloud & Infrastructure**
 
-#### 🐳 Containers & Orchestration
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" width="48" height="48" alt="Helm" title="Helm" />
-</p>
+<img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible&theme=dark" alt="AWS, Azure, Terraform, Ansible" />
 
-#### 🔁 CI/CD
-<p>
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab&theme=dark" />
-</p>
+**Containers & Orchestration**
 
-#### 📊 Observability
-<p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/grafana/loki/main/docs/sources/logo.png" width="48" height="48" alt="Loki" title="Loki" />
-</p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,helm&theme=dark" alt="Docker, Kubernetes, Helm" />
 
-#### 💻 Languages & Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,nodejs,git,vscode,nginx&theme=dark" />
-</p>
+**CI/CD & Version Control**
+
+<img src="https://skillicons.dev/icons?i=jenkins,githubactions,git,gitlab&theme=dark" alt="Jenkins, GitHub Actions, Git, GitLab" />
+
+**Monitoring & Observability**
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Prometheus and Grafana" />
+
+**Systems & Development**
+
+<img src="https://skillicons.dev/icons?i=linux,bash,python,nodejs,vscode&theme=dark" alt="Linux, Bash, Python, Node.js, VS Code" />
 
 </div>
 
 ---
 
-### `>` Certifications
+## 🚀 Featured Projects
 
 <table>
   <tr>
-    <td align="center" width="200">
-      <a href="https://www.credly.com/users/basim-ahamed">
-        <img src="https://img.shields.io/badge/AWS-Solutions_Architect-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white&labelColor=232F3E" />
-      </a><br>
-      <sub>Amazon Web Services · Associate</sub>
+    <td width="50%" valign="top">
+      <h3>🔐 SecureKube</h3>
+      <p><strong>End-to-End DevSecOps Pipeline</strong></p>
+      <p>A secure CI/CD workflow for a Java Spring Boot application, integrating build automation, code quality, vulnerability scanning, containerization, and Kubernetes deployment.</p>
+      <p><sub>Java · Maven · Jenkins · SonarQube · Trivy · Docker · Kubernetes · Prometheus · Grafana</sub></p>
     </td>
-    <td align="center" width="200">
-      <a href="https://www.credly.com/users/basim-ahamed">
-        <img src="https://img.shields.io/badge/Microsoft-AZ--104_Administrator-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white&labelColor=0a1628" />
-      </a><br>
-      <sub>Microsoft Azure · Associate</sub>
+    <td width="50%" valign="top">
+      <h3>☁️ Cloud-Native AWS EKS Platform</h3>
+      <p><strong>Infrastructure as Code on AWS</strong></p>
+      <p>A Terraform-based project focused on provisioning cloud infrastructure for a Kubernetes platform on Amazon EKS.</p>
+      <p><sub>AWS · EKS · Terraform · VPC · Kubernetes</sub></p>
     </td>
-    <td align="center" width="200">
-      <a href="https://www.credly.com/users/basim-ahamed">
-        <img src="https://img.shields.io/badge/Microsoft-AZ--900_Fundamentals-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white&labelColor=0a1628" />
-      </a><br>
-      <sub>Microsoft Azure · Fundamentals</sub>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Terraform Infrastructure Automation</h3>
+      <p><strong>Repeatable Infrastructure Provisioning</strong></p>
+      <p>Infrastructure-as-Code practice focused on defining, provisioning, and managing cloud resources consistently with Terraform.</p>
+      <p><sub>Terraform · AWS · IaC</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 What I'm Exploring</h3>
+      <p><strong>Cloud-Native & Platform Engineering</strong></p>
+      <p>Continuously deepening my knowledge of Kubernetes, GitOps, DevSecOps, and infrastructure observability.</p>
+      <p><sub>Kubernetes · GitOps · DevSecOps · Observability</sub></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### `>` GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=b4xim&theme=github_dark" />
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=b4xim&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=b4xim&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=b4xim&theme=github_dark" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=b4xim&bg_color=0d1117&color=00d4ff&line=58a6ff&point=00d4ff&area=true&hide_border=true" />
-</p>
-
----
-
-### `>` Connect
-
-<p>
-  <a href="https://linkedin.com/in/basim-ahamed" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-basim--ahamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1628" />
-  </a>
-  &nbsp;
-  <a href="mailto:ibasimahmed@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ibasimahmed@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=2d1210" />
-  </a>
-</p>
-
----
+## 🏅 Certifications
 
 <div align="center">
 
-*`~/b4xim` · built with ❤️ and too many terminal sessions*
+<a href="https://www.credly.com/users/basim-ahamed">
+  <img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect Associate" />
+</a>
+<br/><br/>
+<a href="https://www.credly.com/users/basim-ahamed">
+  <img src="https://img.shields.io/badge/Microsoft-Azure_Administrator_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Administrator Associate" />
+</a>
+<br/><br/>
+<a href="https://www.credly.com/users/basim-ahamed">
+  <img src="https://img.shields.io/badge/Microsoft-Azure_Fundamentals-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Fundamentals" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=b4xim&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=60A5FA&text_color=C9D1D9" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=b4xim&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=b4xim&bg_color=0D1117&color=A78BFA&line=60A5FA&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always happy to connect with engineers, cloud professionals, and teams building meaningful technology.
+
+<a href="https://linkedin.com/in/basim-ahamed">
+  <img src="https://img.shields.io/badge/LinkedIn-Basim_Ahamed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:ibasimahmed@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-ibasimahmed%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://github.com/b4xim">
+  <img src="https://img.shields.io/badge/GitHub-b4xim-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<sub>⚡ Learn continuously. Automate thoughtfully. Build securely.</sub>
 
 </div>
